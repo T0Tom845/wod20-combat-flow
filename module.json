@@ -1,0 +1,24 @@
+{
+	"id": "wod20-combat-flow",
+	"title": "WoD20 Combat Flow",
+	"description": "Полный цикл атаки для World of Darkness 20th (оружие → попадание → защита → урон → soak → вампир → запись). Требуется система worldofdarkness. Установка: скопируйте папку в Data/modules и включите модуль в настройках мира. Макрос: await game.wod20CombatFlow.run()",
+	"version": "1.0.0",
+	"compatibility": {
+		"minimum": "13",
+		"verified": "13"
+	},
+	"relationships": {
+		"systems": [
+			{
+				"id": "worldofdarkness",
+				"type": "system"
+			}
+		]
+	},
+	"esmodules": ["scripts/main.js"],
+	"authors": [
+		{
+			"name": "Community"
+		}
+	]
+}

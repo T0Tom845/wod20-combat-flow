@@ -1,0 +1,9 @@
+Как установить (не правят файлы системы WoD):
+1. Скопируйте всю папку wod20-combat-flow в каталог модулей Foundry:
+   <UserData>/Data/modules/wod20-combat-flow
+   (или симлинк: Data/modules/wod20-combat-flow -> эта папка из репозитория).
+2. В мире: Настройки -> Управление модулями -> включите "WoD20 Combat Flow".
+3. Нужна активна система World of Darkness 20th (worldofdarkness).
+4. Макрос (Script, async): await game.wod20CombatFlow.run()
+
+Импорты в scripts/combat-flow.js рассчитаны на путь Data/modules/wod20-combat-flow/scripts/ рядом с Data/systems/worldofdarkness/.
